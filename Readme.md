@@ -25,6 +25,10 @@ curl localhost:80
 
 ## Start FastAPI applications with Uvicorn on ports 1111 and 2222
 ```powershell
+python -m venv venv
+cd venv\Scripts
+pip install fastapi uvicorn
+
 uvicorn main:app --port 1111
 uvicorn main:app --port 2222
 ```
